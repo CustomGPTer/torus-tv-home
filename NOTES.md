@@ -1,10 +1,6 @@
-Torus TV Home 1.0.3
+Torus TV Home 1.0.4
 
-- The torusapps.com app list is only trusted when its signature matches, and every download must match its fingerprint.
-- "Switch them off again" now switches off only the apps a TV update turned back on.
-- The TV's keyboard is never offered for switching off.
-- A new TV PIN is typed twice, and a forgotten PIN can be removed from the phone.
-- "Turn off debugging" is also on your TV's page.
-- Asks before forgetting a saved TV, and clearer messages throughout.
+- Now works on Android 8 and newer: phones with Android 8 or later can use the app, and Torus Home can be installed on Android TV 8 and 9 too.
+- Older Android TVs are read correctly for their Home screen and app list.
 
 Download from https://torusapps.com/torus-tv-home/ or below.
