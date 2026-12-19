@@ -37,7 +37,7 @@ Torus TV Home cleans up Android TV and Google TV from your phone, with no comput
 
 - **Official download:** [torusapps.com/torus-tv-home](https://torusapps.com/torus-tv-home/), with the app's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/torus-tv-home/releases).
-- **Needs:** Android 10 or later on your phone. **Cleans:** Android TV and Google TV. The new Home screen needs Android TV 10 or later.
+- **Needs:** Android 8 or later on your phone. **Cleans:** Android TV and Google TV. The new Home screen needs Android TV 8 or later.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
 ## Privacy
