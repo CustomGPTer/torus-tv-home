@@ -1,8 +1,8 @@
-Torus TV Home 1.0.5
+Torus TV Home 1.0.7: Torus Home on the TV now tells you when an update is ready, plus launcher and restore fixes.
 
-- Find my TV tells you when your phone isn't on Wi-Fi, and lists TVs it can see that still need debugging turned on, with a link to the set-up guide.
-- The Cinematic layout's soft backdrop now works on TVs older than Android 12.
-- Torus Home's opening animation shows once each time the TV starts.
-- Two permissions the app didn't need have been removed.
+- When a new Torus TV Home is out, Torus Home on the TV offers Update now and Later, at most once each time the TV is switched on and never in kids mode.
+- Update now downloads the new version from torusapps.com, checks it is genuine and installs it.
+- Restore checks the old Home works before switching Torus off, and keeps its restore point if a step fails.
+- Includes the 1.0.6 fixes: safer launcher changes, clearer pairing and connecting, layout transfers that wait for the TV to confirm, and many smaller fixes.
 
-Download from https://torusapps.com/torus-tv-home/ or below.
+Installs over the earlier version and keeps everything.
